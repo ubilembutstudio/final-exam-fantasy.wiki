@@ -4,6 +4,7 @@
 Game RPG unik yang menggabungkan turn-based combat dengan ilmu pengetahuan. Pemain ditantang bukan hanya sekedar menguji skill bermain game namun, pemain harus memiliki wawasan yang luas mengenai ilmu pengetahuan untuk bisa bermain dan menyelesaikan game.
 
 # Premise
+Berawal dari pengumuman ujian sekolah, teman-teman Hiro mulai bertingkah aneh dan terlewat ambisius dalam belajar, Hiro menemukan monster yang mengendalikan pikiran mereka. Bisakah Hiro menolong teman mereka?
 
 # Proven-Better-New
 ## Proven
@@ -19,6 +20,9 @@ Terdapat mekanisme menjawab soal sebelum melancarkan serangan
 Seorang anak yang berjuang mengalahkan raja terakhir (ujian akhir) dengan melewati semua rintangan level yang ada
 
 # Story
+Hiro merupakan siswa Sekolah Fantasi, dimana berisi anak-anak yang ceria hingga diumumkannya tanggal ujian. suatu hari, Hiro merasa tidak wajar dengan kebiasaan mereka, dimana teman-temannya menjadi gila belajar! tidak seperti biasanya, mereka tidak bisa membicarakan hal lain selain pelajaran, mata hanya berfokus pada buku, pokoknya jadi semakin aneh, bahkan ada yang tidak pulang ke rumah karena belajar di sekolah.
+
+Hiro yang kebingungan akan tingkah teman-temannya-pun mencari tau alasan dari kejadian ini. Sampai akhirnya  bertemu dengan monster UN, yang sedang mengendalikan pikiran mereka. Bisakah Hiro mengembalikan teman-temannya?
 
 # Gameplay
 ## Goal
@@ -57,10 +61,14 @@ Game ini akan dibuat menggunakan paradigma Object Oriented Programming, dengan t
 
 # Graphics, Sound
 ## Graphics
+Jenis graphic yang digunakan untuk environment, character, items, dan UI adalah 2D Sprite graphic. Perspektif yang digunakan adalah kombinasi dari top-down untuk bagian explorasi dan 2D third-person perspective untuk battle scene
 
 ## Sound
+Background sound yang digunakan adalah chip-tune 8bit. Suara menu dan UI menggunakan efek suara 8bit retro
 
 # Funding & Marketing
 ## Funding
+Investor
 
 ## Marketing
+Target pasar, anak sekolahan yang memiliki komputer atau laptop
