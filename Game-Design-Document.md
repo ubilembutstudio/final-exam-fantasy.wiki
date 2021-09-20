@@ -9,14 +9,9 @@ Game RPG unik yang menggabungkan turn-based combat dengan ilmu pengetahuan. Pema
 Berawal dari pengumuman ujian sekolah, teman-teman Hiro mulai bertingkah aneh dan terlewat ambisius dalam belajar, Hiro menemukan monster yang mengendalikan pikiran mereka. Bisakah Hiro menolong teman mereka?
 
 # Proven-Better-New
-## Proven
-Pokemon (battle mechanics)
-
-## Better
-Tema mengenai sekolah
-
-## New
-Terdapat mekanisme menjawab soal sebelum melancarkan serangan
+- **Proven**: Pokemon (battle mechanics)
+- **Better**: Tema mengenai sekolah
+- **New**: Terdapat mekanisme menjawab soal sebelum melancarkan serangan
 
 # Main Characters
 Seorang anak yang berjuang mengalahkan raja terakhir (ujian akhir) dengan melewati semua rintangan level yang ada
