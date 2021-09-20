@@ -30,11 +30,11 @@ Player memiliki empat skill utama, yaitu matematika, sains, bahasa indonesia, da
 
 ## Game Mechanis
 Secara umum terdapat 3 game mechanics, yaitu
-1. Explore: Pada mechanics ini player dapat mengelilingi map yang sudah ditentukan. Player tidak dapat berjalan melewati tembok atau area-area yang tidak diizinkan.
+1. **Explore**: Pada mechanics ini player dapat mengelilingi map yang sudah ditentukan. Player tidak dapat berjalan melewati tembok atau area-area yang tidak diizinkan.
 
-2. Battle: Battle merupakan mechanics utama di dalam game ini. Pada scene ini, player akan bertarung dengan musuh secara turn based. Player akan memilih jenis serangan yang akan dilancarkan, lalu sesaat sebelum melancarkan serangan, player akan menjawab soal sesuai dengan tema dari musuhnya. Pada saat menjawab soal, terdapat waktu sesuai tingkat kesulitan soalnya, jika player kehabisan waktu atau salah menjawab, maka serangannya akan miss, sebaliknya jika menjawab dengan tepat sebelum waktu habis maka seranganya akan berhasil. Damage yang diberikan player akan dikalikan dengan jumlah skill point yang dimiliki player untuk jenis mata pelajaran yang ditanyakan.
+2. **Battle**: Battle merupakan mechanics utama di dalam game ini. Pada scene ini, player akan bertarung dengan musuh secara turn based. Player akan memilih jenis serangan yang akan dilancarkan, lalu sesaat sebelum melancarkan serangan, player akan menjawab soal sesuai dengan tema dari musuhnya. Pada saat menjawab soal, terdapat waktu sesuai tingkat kesulitan soalnya, jika player kehabisan waktu atau salah menjawab, maka serangannya akan miss, sebaliknya jika menjawab dengan tepat sebelum waktu habis maka seranganya akan berhasil. Damage yang diberikan player akan dikalikan dengan jumlah skill point yang dimiliki player untuk jenis mata pelajaran yang ditanyakan.
 
-3. Skills: Pada bagian ini, player dapat meningkatkan skillnya dengan cara membeli item seperti buku, alat tulis, atau mengikuti les. Terdapat 4 skill, yaitu matematika, sains, bahasa indonesia, dan bahasa inggris.
+3. **Skills**: Pada bagian ini, player dapat meningkatkan skillnya dengan cara membeli item seperti buku, alat tulis, atau mengikuti les. Terdapat 4 skill, yaitu matematika, sains, bahasa indonesia, dan bahasa inggris.
 
 ## Abilities, Levels
 ### Abilities
@@ -64,8 +64,5 @@ Jenis graphic yang digunakan untuk environment, character, items, dan UI adalah 
 Background sound yang digunakan adalah chip-tune 8bit. Suara menu dan UI menggunakan efek suara 8bit retro
 
 # Funding & Marketing
-## Funding
-Investor
-
-## Marketing
-Target pasar, anak sekolahan yang memiliki komputer atau laptop
+- **Funding**: Investor / Pribadi
+- **Marketing**: Target pasar, anak sekolahan yang memiliki komputer atau laptop
